@@ -1,5 +1,3 @@
-<img src="NeuroVoyance1.svg" width="205px" height="205px"><h1>NeuroVoyance</h1>
-
 <h2>NeuroVoyance: Advancing AI Through Decentralization</h2>
 
 <h3>Overview</h3>
